@@ -1,0 +1,170 @@
+/* Custom local fonts loaded directly from folder files */
+@font-face {
+  font-family: 'HeadingFont';
+  src: url('./assets/fonts/young-serif/YoungSerif-Regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'BodyFont';
+  src: url('./assets/fonts/outfit/static/Outfit-Regular.ttf') format('truetype');
+}
+
+/* Global browser configuration baseline resets */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f3e5d8; /* Soft light cream background */
+  font-family: 'BodyFont', sans-serif;
+  font-size: 16px;
+  color: #5f564d; /* Muted brown-charcoal color text */
+  padding: 40px 20px;
+}
+
+/* Base structural wrapper layout */
+.card-layout {
+  background-color: #ffffff;
+  max-width: 650px;
+  margin: 0 auto;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.main-padding {
+  padding: 40px 40px 30px 40px; /* Increased top, left, and right spacing to 40px */
+}
+
+
+/* Responsive Image Handling */
+.banner-box {
+  width: 100%;
+}
+
+.top-img {
+  width: 100%;
+  display: block;
+  height: auto;
+}
+
+/* General Typography configuration */
+h1 {
+  font-family: 'HeadingFont', serif;
+  color: #312e2b;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-family: 'HeadingFont', serif;
+  color: #854632; /* Deep dark reddish/brown accent color */
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+p {
+  line-height: 1.5;
+}
+
+/* Component blocks layout styles */
+.title-block p {
+  margin-bottom: 25px;
+}
+
+.timing-box {
+  background-color: #fff7fb; /* Light pale violet callout panel color */
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.timing-box h3 {
+  color: #7a284e;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.timing-box ul, .dot-list, .number-list {
+  padding-left: 20px;
+}
+
+.timing-box li, .dot-list li, .number-list li {
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.timing-box li::marker {
+  color: #7a284e;
+}
+
+.dot-list li::marker {
+  color: #854632;
+}
+
+.number-list li::marker {
+  color: #854632;
+  font-weight: bold;
+}
+
+.info-group {
+  margin: 25px 0;
+}
+
+.divider-line {
+  border: 0;
+  border-top: 1px solid #e3deda;
+  margin: 25px 0;
+}
+
+/* Rebuilding nutritional component using direct flex rows instead of standard table */
+.stat-rows {
+  margin-top: 15px;
+}
+
+.single-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 20px;
+  border-bottom: 1px solid #e3deda;
+}
+
+.single-row:last-child {
+  border-bottom: none;
+}
+
+.bold-stat {
+  font-weight: bold;
+   color: #7a284e;
+}
+
+/* Bottom tiny labels placement */
+.credit-footer {
+  text-align: center;
+  font-size: 12px;
+  margin-top: 30px;
+}
+
+.credit-footer a {
+  color: #854632;
+}
+
+/* Mobile responsive alterations layout overriding sizes on small mobile monitors */
+@media (max-width: 500px) {
+  body {
+    padding: 0;
+    background-color: #ffffff;
+  }
+  .card-layout {
+    border-radius: 0;
+    max-width: 100%;
+    box-shadow: none; /* Removes any card shadows on small screens */
+  }
+  .main-padding {
+    padding: 24px;
+  }
+  h1 {
+    font-size: 28px;
+  }
+}
